@@ -1,8 +1,7 @@
 {
-  "name": "anti-bullshit-mcp-server",
+  "name": "@iflow-mcp/bmorphism-anti-bullshit-mcp-server",
   "version": "0.1.0",
   "description": "MCP server for analyzing claims, validating sources, and detecting manipulation using multiple epistemological frameworks (empirical, responsible, harmonic, and pluralistic)",
-  "private": true,
   "type": "module",
   "author": {
     "name": "Teglon Labs",
@@ -14,7 +13,7 @@
     "url": "https://github.com/teglon/anti-bullshit-mcp-server.git"
   },
   "bin": {
-    "anti-bullshit-mcp-server": "./build/index.js"
+    "iflow-mcp-bmorphism-anti-bullshit-mcp-server": "./build/index.js"
   },
   "files": [
     "build"
